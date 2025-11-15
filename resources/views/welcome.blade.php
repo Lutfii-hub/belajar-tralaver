@@ -130,6 +130,7 @@
                 <a class="navbar-brand" href="#">
                     <i class="fas fa-tshirt me-2"></i>
                     Toko Fashion
+                    <p
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                     <span class="navbar-toggler-icon"></span>
